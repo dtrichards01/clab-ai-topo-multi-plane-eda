@@ -1,0 +1,2560 @@
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-1-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-1-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-2-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-2-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-3-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-3-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-4-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-4-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-5-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-5-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-6-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-6-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-7-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-7-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-8-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-8-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-9-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-9-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-10-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-10-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-11-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-11-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-12-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-12-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-13-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-13-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-14-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-14-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-15-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-15-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-33-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-1
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-33-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-33-2
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-34-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-1
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-34-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-34-2
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-35-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-1
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-35-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-35-2
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-36-1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-1
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface
+---
+apiVersion: interfaces.eda.nokia.com/v1
+kind: Interface
+metadata:
+  name: leaf-16-plane-1-ethernet-1-36-2
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  enabled: true
+  encapType: 'Null'
+  ethernet:
+    stormControl: {}
+  lldp: true
+  members:
+  - enabled: true
+    interface: ethernet-1-36-2
+    lacpPortPriority: 32768
+    node: leaf-16-plane-1
+  type: Interface

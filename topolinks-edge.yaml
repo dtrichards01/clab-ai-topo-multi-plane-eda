@@ -1,0 +1,475 @@
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-1-plane-1-ethernet-1-33-1--ai-client1a-leaf1-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-1-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-1-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client1a-leaf1
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-1-plane-1-ethernet-1-36-2--ai-client1b-leaf1-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-1-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-1-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client1b-leaf1
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-2-plane-1-ethernet-1-33-1--ai-client2a-leaf2-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-2-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-2-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client2a-leaf2
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-2-plane-1-ethernet-1-36-2--ai-client2b-leaf2-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-2-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-2-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client2b-leaf2
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-5-plane-1-ethernet-1-33-1--ai-client3a-leaf5-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-5-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-5-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client3a-leaf5
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-5-plane-1-ethernet-1-36-2--ai-client3b-leaf5-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-5-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-5-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client3b-leaf5
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-6-plane-1-ethernet-1-33-1--ai-client4a-leaf6-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-6-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-6-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client4a-leaf6
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-6-plane-1-ethernet-1-36-2--ai-client4b-leaf6-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-6-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-6-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client4b-leaf6
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-8-plane-1-ethernet-1-33-1--ai-client5a-leaf8-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-8-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-8-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client5a-leaf8
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-8-plane-1-ethernet-1-36-2--ai-client5b-leaf8-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-8-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-8-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client5b-leaf8
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-9-plane-1-ethernet-1-33-1--ai-client6a-leaf9-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-9-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-9-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client6a-leaf9
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-9-plane-1-ethernet-1-33-2--ai-client6b-leaf9-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-9-plane-1
+      interface: ethernet-1-33-2
+      interfaceResource: leaf-9-plane-1-ethernet-1-33-2
+    remote:
+      node: ai-client6b-leaf9
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-10-plane-1-ethernet-1-34-1--ai-client7a-leaf10-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-10-plane-1
+      interface: ethernet-1-34-1
+      interfaceResource: leaf-10-plane-1-ethernet-1-34-1
+    remote:
+      node: ai-client7a-leaf10
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-10-plane-1-ethernet-1-34-2--ai-client7b-leaf10-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-10-plane-1
+      interface: ethernet-1-34-2
+      interfaceResource: leaf-10-plane-1-ethernet-1-34-2
+    remote:
+      node: ai-client7b-leaf10
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-13-plane-1-ethernet-1-35-1--ai-client8a-leaf13-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-13-plane-1
+      interface: ethernet-1-35-1
+      interfaceResource: leaf-13-plane-1-ethernet-1-35-1
+    remote:
+      node: ai-client8a-leaf13
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-13-plane-1-ethernet-1-35-2--ai-client8b-leaf13-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-13-plane-1
+      interface: ethernet-1-35-2
+      interfaceResource: leaf-13-plane-1-ethernet-1-35-2
+    remote:
+      node: ai-client8b-leaf13
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-14-plane-1-ethernet-1-36-1--ai-client9a-leaf14-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-14-plane-1
+      interface: ethernet-1-36-1
+      interfaceResource: leaf-14-plane-1-ethernet-1-36-1
+    remote:
+      node: ai-client9a-leaf14
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-14-plane-1-ethernet-1-36-2--ai-client9b-leaf14-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-14-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-14-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client9b-leaf14
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-3-plane-1-ethernet-1-33-1--ai-client10-leaf3-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-3-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-3-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client10-leaf3
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-4-plane-1-ethernet-1-33-1--ai-client11-leaf4-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-4-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-4-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client11-leaf4
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-7-plane-1-ethernet-1-36-2--ai-client12-leaf7-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-7-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-7-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client12-leaf7
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-11-plane-1-ethernet-1-33-1--ai-client13-leaf11-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-11-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-11-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client13-leaf11
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-12-plane-1-ethernet-1-36-2--ai-client14-leaf12-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-12-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-12-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client14-leaf12
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-15-plane-1-ethernet-1-33-1--ai-client15-leaf15-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-15-plane-1
+      interface: ethernet-1-33-1
+      interfaceResource: leaf-15-plane-1-ethernet-1-33-1
+    remote:
+      node: ai-client15-leaf15
+      interface: eth1
+      interfaceResource: eth1
+    type: edge
+---
+apiVersion: core.eda.nokia.com/v1
+kind: TopoLink
+metadata:
+  name: leaf-16-plane-1-ethernet-1-36-2--ai-client16-leaf16-eth1
+  namespace: clab-ai-topo-multi-plane
+  labels:
+    eda.nokia.com/role: edge
+spec:
+  links:
+  - local:
+      node: leaf-16-plane-1
+      interface: ethernet-1-36-2
+      interfaceResource: leaf-16-plane-1-ethernet-1-36-2
+    remote:
+      node: ai-client16-leaf16
+      interface: eth1
+      interfaceResource: eth1
+    type: edge

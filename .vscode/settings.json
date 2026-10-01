@@ -1,0 +1,6 @@
+{
+  "yaml.schemas": {
+    "https://crd.eda.dev/interfaces.interfaces.eda.nokia.com/v1": "interfaces*.yaml",
+    "https://crd.eda.dev/core.core.eda.nokia.com/v1": "topolinks*.yaml"
+  }
+}
