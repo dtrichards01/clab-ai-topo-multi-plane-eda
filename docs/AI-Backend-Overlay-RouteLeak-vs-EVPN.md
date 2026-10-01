@@ -41,6 +41,40 @@ Under RouteLeaking the import policy accepts BGP routes that match a prefix-set 
 
 Under EVPN the same underlay still exists, and the EVPN AFI is what advertises the tenant prefixes. Traffic between GPUs is VXLAN to the remote leaf system address, with VNI 200 on the routed vxlan-interface.
 
+## Pros and cons
+
+No latency, loss, or throughput measurement. The comparison is the forwarding and control-plane model observed on this backend.
+
+### Route leaking
+
+**Pros**
+
+- GPU packets stay native IPv6, so the IP MTU of 4200 is available to the payload.
+- Commits on H5-64O SR Linux **26.3.1**. EVPN does not.
+- A remote `/64` is ordinary BGP ECMP: preference 170, 16 link-local nexthops (8 spines × 2), underlay ECMP up to 128.
+- Control plane is the underlay IPv6 sessions plus two leak policies. The EVPN address family stays disabled.
+
+**Cons**
+
+- Every GPU subnet is in the global table: **128** exact `/64`s on the leaves and on the spines. The table grows with every edge port. The export policy also sends neighbor-discovery host routes into `default`.
+- Spines have no tenant VRF. They forward those `/64`s as ordinary global routes.
+- Isolation is the import prefix-set (accept those `/64`s, reject the rest). A second isolation group is another VRF, and its prefixes are still published into the same global table.
+
+### EVPN
+
+**Pros**
+
+- The remote `/64` stays in `gpu1-to-gpu4` as **bgp-evpn** and is absent from the leaf `default` table. The underlay reaches the remote leaf system address. The tenant route has one nexthop, `11.0.0.1` over `tunnel:vxlan` VNI **200**.
+- Leaf global tables are not filled with every other leaf’s GPU subnets. Path diversity is how the underlay resolves that VTEP.
+- Each isolation group remains its own VRF. The EVPN address family is enabled (`rapid-update`, `inter-as-vpn`).
+
+**Cons**
+
+- VXLAN adds an outer header, so less of the 4200-byte IP MTU is left for the GPU packet.
+- H5-64O needs SR Linux **26.7.1** or later. On **26.3.1** the commit fails, the nodes keep the last route-leak config, and ConfigEngine raises `ReconcileFailure`.
+- EVPN multipath on the leaf is max **64**, against **128** for route-leak unicast ECMP. This fabric’s 16 underlay paths still fit.
+- This backend used one routed VNI, **200**, for the single group `gpu1-to-gpu4`. The spine global table was not checked again after the cutover. The leaf `default` table no longer had the sample prefix.
+
 ## What stays the same when you switch
 
 These fields are not part of `spec.type.overlay`. They were the same in the CR before and after the EVPN commit, and the on-box gateways did not change.

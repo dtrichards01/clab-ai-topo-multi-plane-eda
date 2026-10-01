@@ -2,7 +2,7 @@
 
 **Namespace:** `clab-ai-topo-multi-plane`  
 **EDA:** Kind #1 `https://100.124.186.50:9443`  
-**Backend:** `4-leaf-stripe-rackunit` — overlay **EVPN** as of 2026-10-01 (SR Linux **26.7.2**). Behavior versus RouteLeaking: [docs/AI-Backend-Overlay-RouteLeak-vs-EVPN.md](docs/AI-Backend-Overlay-RouteLeak-vs-EVPN.md).
+**Backend:** `4-leaf-stripe-rackunit` — overlay **EVPN** as of 2026-10-01 (SR Linux **26.7.2**). RouteLeaking versus EVPN behavior and pros/cons: [docs/AI-Backend-Overlay-RouteLeak-vs-EVPN.md](docs/AI-Backend-Overlay-RouteLeak-vs-EVPN.md).
 
 ISL TopoLinks use **spine = local**, **leaf = remote** (required for ai-backend-fabric). Edge links use **leaf = local**, **client = remote**.
 
