@@ -8,6 +8,8 @@
 | **Recorded** | 2026-10-01, after `spec.type.overlay` was set to **EVPN** and the commit succeeded |
 | **Related** | Interface/TopoLink CRs in this repo. QoS attachment is unchanged: `netbox-eda-lab/docs/EDA-QoS-RoCEv2-Tech-Note.md`. This is **not** the H5-32D VirtualNetwork lab (`clab-h5-2x2`). |
 
+VRF-to-VRF extranet on VirtualNetworks (Talos DCI, same-node leak, prefixes stay out of default) is a different design: `eda-dci-lab/docs/SRL-VRF-Route-Leak-Tech-Note.md`. This note is the AI Backend choice between leaking a GPU VRF with **default** and carrying the tenant in EVPN.
+
 `spec.type.overlay` is the only field that selects the forwarding model. Omit it and the backend uses **RouteLeaking**. Set it to **EVPN** and the same GPU tenant is carried as VXLAN with an EVPN interface-less (IFL) control plane.
 
 On H5-64O, **26.3.1 cannot commit EVPN**. The leaf schema has no `tunnel-interface`, so ConfigEngine keeps the last RouteLeaking config (transactions 153 and 154, alarm `ReconcileFailure` on this Backend). SRL **26.7.1** added EVPN-IFL on 7220 IXR-H5. This lab was moved to **26.7.2** on 2026-10-01 and the EVPN commit then succeeded.
